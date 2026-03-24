@@ -1,0 +1,8 @@
+PySide6
+numpy
+librosa
+soundfile
+tensorflow
+tensorflow-hub
+pandas
+pytest
